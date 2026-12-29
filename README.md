@@ -1,5 +1,4 @@
-# AjayM2004-CODING_KNOWLEDGE_ASSISTANT
-# DSA Memory: Coding Knowledge Assistant
+# DSA Memory Project: Coding Knowledge Assistant
 
 A Retrieval-Augmented Generation (RAG) assistant for revisiting your own Data Structures and Algorithms notes. Upload your PDF solutions, ask a question, and get an answer grounded in your notes, with the PDF names and page numbers it drew on.
 
@@ -62,8 +61,8 @@ Text is split page by page into chunks of 1000 characters with an overlap of 200
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/AjayM2004/AjayM2004-CODING_KNOWLEDGE_ASSISTANT.git
-cd AjayM2004-CODING_KNOWLEDGE_ASSISTANT
+git clone https://github.com/RagulVenkat7/capgemini-project.git
+cd capgemini-project
 ```
 
 ### 2. Set up the backend
